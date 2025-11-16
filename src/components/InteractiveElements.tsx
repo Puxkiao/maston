@@ -203,6 +203,7 @@ export const FloatingElement: React.FC<FloatingElementProps> = ({
 // Hook for scroll animations
 export const useScrollAnimation = () => {
   useEffect(() => {
+    const { initScrollAnimations } = require('../utils/animations');
     initScrollAnimations();
   }, []);
 };
@@ -210,6 +211,7 @@ export const useScrollAnimation = () => {
 // Hook for hover effects
 export const useHoverEffects = () => {
   useEffect(() => {
+    const { initHoverEffects } = require('../utils/animations');
     initHoverEffects();
   }, []);
 };

@@ -1,0 +1,27 @@
+{
+  "name": "number-converter-cli",
+  "version": "1.0.0",
+  "description": "Program Konversi Sistem Bilangan - CLI Version",
+  "main": "number-converter-cli.js",
+  "bin": {
+    "number-converter": "./number-converter-cli.js"
+  },
+  "scripts": {
+    "start": "node number-converter-cli.js",
+    "build:exe": "pkg number-converter-cli.js --targets node18-win-x64 --output dist/number-converter.exe"
+  },
+  "keywords": [
+    "number",
+    "converter",
+    "binary",
+    "decimal",
+    "octal",
+    "hexadecimal"
+  ],
+  "author": "",
+  "license": "MIT",
+  "pkg": {
+    "assets": [],
+    "outputPath": "dist"
+  }
+}

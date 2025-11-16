@@ -3,6 +3,7 @@ import HomePage from "./pages/Home";
 import AboutPage from "./pages/About";
 import MenuPage from "./pages/Menu";
 import ContactPage from "./pages/Contact";
+import ConverterPage from "./pages/Converter";
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
       <Route path="/about" element={<AboutPage />} />
       <Route path="/menu" element={<MenuPage />} />
       <Route path="/contact" element={<ContactPage />} />
+      <Route path="/converter" element={<ConverterPage />} />
     </Routes>
   );
 }

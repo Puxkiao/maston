@@ -43,7 +43,7 @@ export const AnimationController = {
       parallaxElements.forEach(element => {
         const speed = parseFloat(element.getAttribute('data-speed') || '0.5');
         const yPos = -(scrolled * speed);
-        element.style.transform = `translateY(${yPos}px)`;
+        (element as HTMLElement).style.transform = `translateY(${yPos}px)`;
       });
     });
   },
@@ -53,13 +53,14 @@ export const AnimationController = {
     const buttons = document.querySelectorAll('.interactive-button');
     
     buttons.forEach(button => {
-      button.addEventListener('mouseenter', (e) => {
+      button.addEventListener('mouseenter', (e: Event) => {
+        const mouseEvent = e as MouseEvent;
         const rect = button.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
+        const x = mouseEvent.clientX - rect.left;
+        const y = mouseEvent.clientY - rect.top;
         
-        button.style.setProperty('--mouse-x', `${x}px`);
-        button.style.setProperty('--mouse-y', `${y}px`);
+        (button as HTMLElement).style.setProperty('--mouse-x', `${x}px`);
+        (button as HTMLElement).style.setProperty('--mouse-y', `${y}px`);
       });
     });
   },
